@@ -1,0 +1,3 @@
+The [cash app direct deposit](https://i-cashapp.com/cash-app-direct-deposit/) lets people to receive paychecks, government stimulus checks and tax refund, etc. directly on Cash App. To enable direct deposit, the user needs to share the routing and account number with the concerned organization. Once direct deposit is enabled, one can receive up to $25000 per direct deposit and $50000 in 24 hours. 
+
+Read More :- [https://i-cashapp.com/cash-app-direct-deposit/](https://i-cashapp.com/cash-app-direct-deposit/)
